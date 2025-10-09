@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Học vấn & Thành tích - Đỗ Nguyễn Trần Hoài Bắc</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+            margin: 0;
+            padding-top: 60px;
+            scroll-behavior: smooth;
+        }
+
+        /* Theme Color - Xanh biển/Teal cho Heading/Header */
+        :root {
+            --primary-color: #008080; 
+            --dark-bg: #1c3d52;
+            --text-white: #ffffff;
+        }
+
+        /* Header Navigation - Nền xanh biển, căn phải */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--primary-color);
+            color: var(--text-white);
+            padding: 10px 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+        }
+        /* Header Navigation - Căn giữa nội dung */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--primary-color);
+            color: var(--text-white);
+            padding: 10px 0; /* Giữ padding dọc, loại bỏ padding ngang */
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+        }
+
+        /* Wrapper mới để giới hạn độ rộng nội dung navigation */
+        .nav-wrapper {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px; /* Thêm padding ngang để nội dung không chạm lề */
+        }
+
+        .nav-list {
+            list-style: none;
+            display: flex;
+            justify-content: flex-end;
+            margin: 0;
+            padding: 0;
+            flex-wrap: wrap;
+        }
+
+        .nav-item a {
+            color: var(--text-white);
+            text-decoration: none;
+            padding: 8px 15px;
+            display: block;
+            transition: background-color 0.3s;
+            font-size: 0.9rem;
+            border-radius: 4px;
+        }
+
+        .nav-item a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        /* Active Page Link Style */
+        .nav-item a.nav-active {
+            background-color: rgba(255, 255, 255, 0.3);
+            font-weight: bold;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .section {
+            padding: 40px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .section h2 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 10px;
+            font-size: 1.8rem;
+        }
+        
+        /* Certificate Card Specifics */
+        @media (max-width: 768px) {
+            .nav-list {
+                justify-content: center;
+            }
+            .certificate-card {
+                width: 100% !important;
+                margin-top: 10px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation (Fixed Top) -->
+    <header class="header">
+        <nav>
+            <ul class="nav-list">
+                <li class="nav-item"><a href="index.html">Trang chủ</a></li>
+                <li class="nav-item"><a href="education.html" class="nav-active">Học vấn & Thành tích</a></li>
+                <li class="nav-item"><a href="skill.html">Kỹ năng & Kinh nghiệm</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        
+        <!-- Section 3: Học vấn - Thành tích - Học bổng -->
+        <section id="hocvan" class="section">
+            <h2>Học vấn - Thành tích - Học bổng</h2>
+            
+            <!-- Học vấn -->
+            <div style="margin-bottom: 30px;">
+                <h3 style="color: var(--primary-color); border-left: 4px solid var(--primary-color); padding-left: 10px;">Học vấn</h3>
+                <p style="background-color: #f7f7f7; padding: 15px; border-radius: 4px;">
+                    <strong>Đại học Lạc Hồng</strong> - Năm 2, Ngành Công nghệ thông tin.<br>
+                    <strong>GPA trung bình:</strong> Đạt 3.5/4.0.
+                </p>
+            </div>
+
+            <!-- Thành tích & Học bổng -->
+            <div>
+                <h3 style="color: var(--primary-color); border-left: 4px solid var(--primary-color); padding-left: 10px;">Các thành tích nổi bật trong quá trình học tập</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                        <span style="color: var(--primary-color); position: absolute; left: 0; font-size: 1.2rem;">&rsaquo;</span> Đạt học bổng duy trì trong suốt quá trình học đại học.
+                    </li>
+                    <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                        <span style="color: var(--primary-color); position: absolute; left: 0; font-size: 1.2rem;">&rsaquo;</span> Giải tham dự EPICS đợt thứ 7 về dự án khởi nghiệp (tham gia thiết kế ý tưởng).
+                    </li>
+                    <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                        <span style="color: var(--primary-color); position: absolute; left: 0; font-size: 1.2rem;">&rsaquo;</span> Đạt giải Ba trong hoạt động thiết kế của câu lạc bộ tại trường THPT.
+                    </li>
+                    <li style="margin-bottom: 10px; padding-left: 20px; position: relative;">
+                        <span style="color: var(--primary-color); position: absolute; left: 0; font-size: 1.2rem;">&rsaquo;</span> Giải Khuyến khích cuộc thi thiết kế poster nhân dịp lễ kỷ niệm của trường.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section 6: Giải thưởng, chứng chỉ (Card dọc) -->
+        <section id="chungchi" class="section" style="border-bottom: none;">
+            <h2>Giải thưởng, Chứng chỉ</h2>
+            
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-around; gap: 20px;">
+                
+                <!-- Card 1: Giải Khuyến khích Poster -->
+                <div class="certificate-card" style="width: calc(25% - 15px); min-width: 150px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center;">
+                    <div style="height: 120px; background-color: #f0fff0; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #ddd;">
+                        <span style="font-size: 40px; color: #4CAF50;">&#127942;</span>
+                    </div>
+                    <div style="padding: 15px;">
+                        <strong style="color: var(--primary-color);">Giải Khuyến khích</strong>
+                        <p style="margin: 5px 0 0; font-size: 0.9rem;">Thiết kế Poster Lễ kỷ niệm trường.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Giải Ba CLB Thiết kế -->
+                <div class="certificate-card" style="width: calc(25% - 15px); min-width: 150px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center;">
+                    <div style="height: 120px; background-color: #f0fff0; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #ddd;">
+                        <span style="font-size: 40px; color: #4CAF50;">&#127941;</span>
+                    </div>
+                    <div style="padding: 15px;">
+                        <strong style="color: var(--primary-color);">Giải Ba Cuộc thi</strong>
+                        <p style="margin: 5px 0 0; font-size: 0.9rem;">Hoạt động Thiết kế nội bộ Câu lạc bộ.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Chứng chỉ Figma Coursera (Đã thay bằng ffui.png) -->
+                <div class="certificate-card" style="width: calc(25% - 15px); min-width: 150px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center;">
+                    <div style="height: 120px; background-color: #ffebee; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #ddd; padding: 10px;">
+                         <!-- Ảnh Chứng chỉ Figma UI -->
+                         <img src="ffui.png" alt="Chứng chỉ Figma UI Designer" class="certificate-image">
+                    </div>
+                    <div style="padding: 15px;">
+                        <strong style="color: var(--primary-color);">Coursera Certificate</strong>
+                        <p style="margin: 5px 0 0; font-size: 0.9rem;">Figma for UI Designer.</p>
+                    </div>
+                </div>
+                
+                <!-- Card 4: Chứng chỉ HCD Coursera (Đã thay bằng hcd.png) -->
+                <div class="certificate-card" style="width: calc(25% - 15px); min-width: 150px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center;">
+                    <div style="height: 120px; background-color: #ffebee; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #ddd; padding: 10px;">
+                         <!-- Ảnh Chứng chỉ Human Centered Design -->
+                         <img src="hcd.png" alt="Chứng chỉ Human Centered Design" class="certificate-image">
+                    </div>
+                    <div style="padding: 15px;">
+                        <strong style="color: var(--primary-color);">Coursera Certificate</strong>
+                        <p style="margin: 5px 0 0; font-size: 0.9rem;">Human Centered Design (HCD).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer Contact (Nền đen xanh, chữ trắng) -->
+    <footer style="background-color: var(--dark-bg); color: var(--text-white); padding: 30px 20px; text-align: center; font-size: 0.9rem;">
+        <div class="container">
+            <h3 style="color: var(--text-white); margin-top: 0; border-bottom: 1px solid rgba(255, 255, 255, 0.2); padding-bottom: 10px;">Liên hệ</h3>
+            <div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 10px;">
+                <p style="margin: 5px 0;"><strong>Địa chỉ:</strong> Vườn dừa, Biên Hòa, Đồng Nai</p>
+                <p style="margin: 5px 0;"><strong>Điện thoại:</strong> 0365836506</p>
+                <p style="margin: 5px 0;"><strong>Email:</strong> <a href="mailto:dnth.bac@gmail.com" style="color: #4CAF50; text-decoration: none;">dnth.bac@gmail.com</a></p>
+                <p style="margin: 5px 0;">
+                    <a href="https://github.com/HBbdVJP" target="_blank" style="color: #aaa; text-decoration: none; margin-right: 15px;">
+                        GitHub
+                    </a>
+                    |
+                    <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" style="color: #aaa; text-decoration: none; margin-left: 15px;">
+                         LinkedIn
+                    </a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Smooth Scrolling (kept for internal section linking if needed) -->
+    <script>
+        function scrollToSection(event, id) {
+            event.preventDefault();
+            const element = document.getElementById(id);
+            if (element) {
+                const headerHeight = document.querySelector('.header').offsetHeight;
+                const offsetTop = element.offsetTop - headerHeight - 10;
+                
+                window.scrollTo({
+                    top: offsetTop,
+                    behavior: 'smooth'
+                });
+            }
+        }
+    </script>
+
+</body>
+</html>
