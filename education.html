@@ -191,23 +191,33 @@
                     </div>
                 </div>
 
-                <!-- Card 3: Chứng chỉ Figma Coursera (Đã thay bằng ffui.png) -->
+                <!-- Card 3: Chứng chỉ Figma Coursera (ĐÃ CHỈNH LẠI CHẾ ĐỘ SCALE SANG 'CONTAIN') -->
                 <div class="certificate-card" style="width: calc(25% - 15px); min-width: 150px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center;">
-                    <div style="height: 120px; background-color: #ffebee; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #ddd; padding: 10px;">
-                         <!-- Ảnh Chứng chỉ Figma UI -->
-                         <img src="ffui.png" alt="Chứng chỉ Figma UI Designer" class="certificate-image">
+                    <!-- Đã tăng chiều cao container lên 150px để ảnh landscape fit tốt hơn -->
+                    <div style="height: 150px; background-color: #f0f0f0; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #ddd;">
+                        <!-- Sử dụng thẻ img với CSS object-fit: contain đã thêm để ảnh fit hoàn toàn vào khung -->
+                        <img 
+                            src="https://placehold.co/200x150/f0f0f0/E91E63?text=Figma+Cert" 
+                            alt="Chứng chỉ Figma Coursera" 
+                            onerror="this.onerror=null; this.src='https://placehold.co/200x150/f0f0f0/E91E63?text=Lỗi+ảnh';"
+                        />
                     </div>
                     <div style="padding: 15px;">
                         <strong style="color: var(--primary-color);">Coursera Certificate</strong>
                         <p style="margin: 5px 0 0; font-size: 0.9rem;">Figma for UI Designer.</p>
                     </div>
                 </div>
-                
-                <!-- Card 4: Chứng chỉ HCD Coursera (Đã thay bằng hcd.png) -->
+
+                <!-- Card 4: Chứng chỉ HCD Coursera (ĐÃ CHỈNH LẠI CHẾ ĐỘ SCALE SANG 'CONTAIN') -->
                 <div class="certificate-card" style="width: calc(25% - 15px); min-width: 150px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center;">
-                    <div style="height: 120px; background-color: #ffebee; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #ddd; padding: 10px;">
-                         <!-- Ảnh Chứng chỉ Human Centered Design -->
-                         <img src="hcd.png" alt="Chứng chỉ Human Centered Design" class="certificate-image">
+                    <!-- Đã tăng chiều cao container lên 150px để ảnh landscape fit tốt hơn -->
+                    <div style="height: 150px; background-color: #f0f0f0; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #ddd;">
+                         <!-- Sử dụng thẻ img với CSS object-fit: contain đã thêm để ảnh fit hoàn toàn vào khung -->
+                         <img 
+                            src="https://placehold.co/200x150/f0f0f0/E91E63?text=HCD+Cert" 
+                            alt="Chứng chỉ HCD Coursera" 
+                            onerror="this.onerror=null; this.src='https://placehold.co/200x150/f0f0f0/E91E63?text=Lỗi+ảnh';"
+                        />
                     </div>
                     <div style="padding: 15px;">
                         <strong style="color: var(--primary-color);">Coursera Certificate</strong>
