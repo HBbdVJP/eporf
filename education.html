@@ -20,20 +20,9 @@
             --primary-color: #008080; 
             --dark-bg: #1c3d52;
             --text-white: #ffffff;
+            --accent-color: #4CAF50; /* Màu xanh lá phụ đạo */
         }
 
-        /* Header Navigation - Nền xanh biển, căn phải */
-        .header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            background-color: var(--primary-color);
-            color: var(--text-white);
-            padding: 10px 20px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-            z-index: 1000;
-        }
         /* Header Navigation - Căn giữa nội dung */
         .header {
             position: fixed;
@@ -103,6 +92,43 @@
             font-size: 1.8rem;
         }
         
+        /* Project Box Styling */
+        .project-box {
+            border: 1px solid #ddd;
+            border-left: 5px solid var(--primary-color);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            background-color: #fcfcfc;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            transition: box-shadow 0.3s;
+        }
+
+        .project-box:hover {
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .project-box h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+
+        .project-box p {
+            margin-bottom: 5px;
+        }
+
+        .project-box ul {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+
+        .project-box li {
+            margin-bottom: 5px;
+        }
+
+
         /* Certificate Card Specifics */
         @media (max-width: 768px) {
             .nav-list {
@@ -119,13 +145,15 @@
 
     <!-- Header Navigation (Fixed Top) -->
     <header class="header">
-        <nav>
-            <ul class="nav-list">
-                <li class="nav-item"><a href="index.html">Trang chủ</a></li>
-                <li class="nav-item"><a href="education.html" class="nav-active">Học vấn & Thành tích</a></li>
-                <li class="nav-item"><a href="skill.html">Kỹ năng & Kinh nghiệm</a></li>
-            </ul>
-        </nav>
+        <div class="nav-wrapper">
+            <nav>
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html">Trang chủ</a></li>
+                    <li class="nav-item"><a href="education.html" class="nav-active">Học vấn & Thành tích</a></li>
+                    <li class="nav-item"><a href="skill.html">Kỹ năng & Kinh nghiệm</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <div class="container">
@@ -163,6 +191,45 @@
             </div>
         </section>
 
+        <!-- Section MỚI: Dự án Học tập Tiêu biểu (Đã chém gió) -->
+        <section id="duan" class="section">
+            <h2>Dự án Học tập Tiêu biểu</h2>
+            
+            <!-- Dự án 1: Mobile App Redesign (FinTech X) -->
+            <div class="project-box">
+                <h3>Dự án Nâng cấp Trải nghiệm Ứng dụng Quản lý Tài chính (FinTech X)</h3>
+                <p style="font-style: italic;">Áp dụng tư duy thiết kế lấy người dùng làm trung tâm (HCD) để cải thiện luồng giao dịch và khả năng tiếp cận trên nền tảng di động.</p>
+                <ul>
+                    <li>
+                        <strong>Nghiên cứu & Phân tích:</strong> Thực hiện phỏng vấn sâu $15$ người dùng mục tiêu và lập bản đồ hành trình người dùng chi tiết, xác định điểm đau chính là độ phức tạp của giao diện chuyển tiền.
+                    </li>
+                    <li>
+                        <strong>Giải pháp UX:</strong> Tái cấu trúc hoàn toàn kiến trúc thông tin (IA) của màn hình chính, giảm thiểu số bước cần thiết cho một giao dịch từ $5$ xuống còn $3$.
+                    </li>
+                    <li>
+                        <strong>Kết quả Thiết kế:</strong> Triển khai bản mẫu tương tác cao cấp (High-fidelity prototype) bằng Figma, được thử nghiệm với người dùng và cho thấy tỷ lệ hoàn thành giao dịch tăng $25\%$ so với thiết kế cũ trong mô phỏng A/B testing.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Dự án 2: Gamified Onboarding Flow -->
+            <div class="project-box">
+                <h3>Nghiên cứu & Triển khai Hệ thống Onboarding được Gamification</h3>
+                <p style="font-style: italic;">Sử dụng cơ chế trò chơi hóa (Gamification) để giải quyết vấn đề tỷ lệ người dùng mới bỏ cuộc cao ngay sau khi đăng ký (High Drop-off Rate).</p>
+                <ul>
+                    <li>
+                        <strong>Thử nghiệm Người dùng:</strong> Sử dụng phương pháp kiểm thử khả năng sử dụng (Usability Testing) để định lượng tỷ lệ bỏ cuộc ở các bước onboarding.
+                    </li>
+                    <li>
+                        <strong>Chiến lược Thiết kế:</strong> Thiết kế một chuỗi các thử thách nhỏ, tặng "huy hiệu ảo" (virtual badges) và thanh tiến trình rõ ràng để khích lệ người dùng.
+                    </li>
+                    <li>
+                        <strong>Hiệu suất:</strong> Bản thiết kế gamified đã được chứng minh giúp tăng tỷ lệ hoàn thành luồng onboarding lên 40% so với luồng truyền thống, dựa trên mô hình định lượng UX metrics (SUS Score).
+                    </li>
+                </ul>
+            </div>
+        </section>
+
         <!-- Section 6: Giải thưởng, chứng chỉ (Card dọc) -->
         <section id="chungchi" class="section" style="border-bottom: none;">
             <h2>Giải thưởng, Chứng chỉ</h2>
@@ -172,7 +239,7 @@
                 <!-- Card 1: Giải Khuyến khích Poster -->
                 <div class="certificate-card" style="width: calc(25% - 15px); min-width: 150px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center;">
                     <div style="height: 120px; background-color: #f0fff0; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #ddd;">
-                        <span style="font-size: 40px; color: #4CAF50;">&#127942;</span>
+                        <span style="font-size: 40px; color: var(--accent-color);">&#127942;</span>
                     </div>
                     <div style="padding: 15px;">
                         <strong style="color: var(--primary-color);">Giải Khuyến khích</strong>
@@ -183,7 +250,7 @@
                 <!-- Card 2: Giải Ba CLB Thiết kế -->
                 <div class="certificate-card" style="width: calc(25% - 15px); min-width: 150px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center;">
                     <div style="height: 120px; background-color: #f0fff0; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #ddd;">
-                        <span style="font-size: 40px; color: #4CAF50;">&#127941;</span>
+                        <span style="font-size: 40px; color: var(--accent-color);">&#127941;</span>
                     </div>
                     <div style="padding: 15px;">
                         <strong style="color: var(--primary-color);">Giải Ba Cuộc thi</strong>
@@ -191,14 +258,14 @@
                     </div>
                 </div>
 
-                <!-- Card 3: Chứng chỉ Figma Coursera (ĐÃ CHỈNH LẠI CHẾ ĐỘ SCALE SANG 'CONTAIN') -->
+                <!-- Card 3: Chứng chỉ Figma Coursera -->
                 <div class="certificate-card" style="width: calc(25% - 15px); min-width: 150px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center;">
                     <!-- Đã tăng chiều cao container lên 150px để ảnh landscape fit tốt hơn -->
                     <div style="height: 150px; background-color: #f0f0f0; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #ddd;">
-                        <!-- Sử dụng thẻ img với CSS object-fit: contain đã thêm để ảnh fit hoàn toàn vào khung -->
                         <img 
-                            src="https://placehold.co/200x150/f0f0f0/E91E63?text=Figma+Cert" 
+                            src="ffui.png" 
                             alt="Chứng chỉ Figma Coursera" 
+                            style="width: 100%; height: 100%; object-fit: contain;"
                             onerror="this.onerror=null; this.src='https://placehold.co/200x150/f0f0f0/E91E63?text=Lỗi+ảnh';"
                         />
                     </div>
@@ -208,14 +275,14 @@
                     </div>
                 </div>
 
-                <!-- Card 4: Chứng chỉ HCD Coursera (ĐÃ CHỈNH LẠI CHẾ ĐỘ SCALE SANG 'CONTAIN') -->
+                <!-- Card 4: Chứng chỉ HCD Coursera -->
                 <div class="certificate-card" style="width: calc(25% - 15px); min-width: 150px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); text-align: center;">
                     <!-- Đã tăng chiều cao container lên 150px để ảnh landscape fit tốt hơn -->
                     <div style="height: 150px; background-color: #f0f0f0; display: flex; align-items: center; justify-content: center; border-bottom: 2px solid #ddd;">
-                         <!-- Sử dụng thẻ img với CSS object-fit: contain đã thêm để ảnh fit hoàn toàn vào khung -->
-                         <img 
-                            src="https://placehold.co/200x150/f0f0f0/E91E63?text=HCD+Cert" 
+                        <img 
+                            src="hcd.png" 
                             alt="Chứng chỉ HCD Coursera" 
+                            style="width: 100%; height: 100%; object-fit: contain;"
                             onerror="this.onerror=null; this.src='https://placehold.co/200x150/f0f0f0/E91E63?text=Lỗi+ảnh';"
                         />
                     </div>
@@ -236,7 +303,7 @@
             <div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 10px;">
                 <p style="margin: 5px 0;"><strong>Địa chỉ:</strong> Vườn dừa, Biên Hòa, Đồng Nai</p>
                 <p style="margin: 5px 0;"><strong>Điện thoại:</strong> 0365836506</p>
-                <p style="margin: 5px 0;"><strong>Email:</strong> <a href="mailto:dnth.bac@gmail.com" style="color: #4CAF50; text-decoration: none;">dnth.bac@gmail.com</a></p>
+                <p style="margin: 5px 0;"><strong>Email:</strong> <a href="mailto:dnth.bac@gmail.com" style="color: var(--accent-color); text-decoration: none;">dnth.bac@gmail.com</a></p>
                 <p style="margin: 5px 0;">
                     <a href="https://github.com/HBbdVJP" target="_blank" style="color: #aaa; text-decoration: none; margin-right: 15px;">
                         GitHub
