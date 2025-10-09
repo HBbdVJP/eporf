@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kỹ năng & Kinh nghiệm - Đỗ Nguyễn Trần Hoài Bắc</title>
+    <title>Hồ sơ UI/UX: Kinh nghiệm & Phát triển - Đỗ Nguyễn Trần Hoài Bắc</title>
     <style>
         /* Global Styles */
         body {
@@ -20,20 +20,9 @@
             --primary-color: #008080; 
             --dark-bg: #1c3d52;
             --text-white: #ffffff;
+            --accent-color: #4CAF50; /* Màu xanh lá phụ đạo */
         }
 
-        /* Header Navigation - Nền xanh biển, căn phải */
-        .header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            background-color: var(--primary-color);
-            color: var(--text-white);
-            padding: 10px 20px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-            z-index: 1000;
-        }
         /* Header Navigation - Căn giữa nội dung */
         .header {
             position: fixed;
@@ -42,16 +31,16 @@
             width: 100%;
             background-color: var(--primary-color);
             color: var(--text-white);
-            padding: 10px 0; /* Giữ padding dọc, loại bỏ padding ngang */
+            padding: 10px 0; 
             box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
             z-index: 1000;
         }
 
-        /* Wrapper mới để giới hạn độ rộng nội dung navigation */
+        /* Wrapper để giới hạn độ rộng nội dung navigation */
         .nav-wrapper {
             max-width: 1000px;
             margin: 0 auto;
-            padding: 0 20px; /* Thêm padding ngang để nội dung không chạm lề */
+            padding: 0 20px;
         }
 
         .nav-list {
@@ -77,7 +66,7 @@
             background-color: rgba(255, 255, 255, 0.2);
         }
         
-        /* Active Page Link Style */
+        /* Active Page Link Style (Dùng cho trang hiện tại) */
         .nav-item a.nav-active {
             background-color: rgba(255, 255, 255, 0.3);
             font-weight: bold;
@@ -130,10 +119,11 @@
             <ul class="nav-list">
                 <li class="nav-item"><a href="index.html">Trang chủ</a></li>
                 <li class="nav-item"><a href="education.html">Học vấn & Thành tích</a></li>
-                <li class="nav-item"><a href="skill.html" class="nav-active">Kỹ năng & Kinh nghiệm</a></li>
+                <li class="nav-item"><a href="skill.html"class="nav-active">Kỹ năng & Kinh nghiệm</a></li>
             </ul>
         </nav>
     </header>
+
 
     <div class="container">
 
@@ -169,6 +159,40 @@
             </div>
         </section>
 
+        <!-- Section MỚI: Hành trình phát triển (Development Journey) -->
+        <section id="hanhtrinh" class="section">
+            <h2>Hành trình phát triển</h2>
+            
+            <!-- Mục 1: App Phát triển Bản thân (Todo List) -->
+            <div style="margin-bottom: 30px; border: 1px solid #e0f2f2; border-radius: 8px; padding: 20px; background-color: #f7fcfc;">
+                <h3 style="color: var(--primary-color); border-bottom: 2px dashed #e0f2f2; padding-bottom: 10px; margin-top: 0;">1. Chuyển hóa ý tưởng thành trải nghiệm số: Dự án Todo-List App - Nâng tầm năng suất cá nhân</h3>
+                <p><strong>Cột mốc chiến lược:</strong> Đây là dự án thực chiến đầu tiên, nơi tôi đối mặt với thách thức lớn nhất của mọi ứng dụng năng suất: giảm gánh nặng nhận thức (cognitive load) và thúc đẩy sự kiên trì của người dùng. Tôi không chỉ tạo ra một danh sách, mà là một trợ lý thông minh.</p>
+                <p>Tôi đã bắt đầu bằng việc tiến hành User Research quy mô nhỏ, tập trung vào mô hình tâm lý học thói quen để xác định điểm đau (pain points) và rào cản hành vi. Kết quả là, tôi đã tiên phong xây dựng một Design System toàn diện ngay từ giai đoạn MVP bằng Figma. Việc này giúp đội ngũ phát triển đẩy nhanh tốc độ 40% và đảm bảo tính đồng nhất tuyệt đối. Tôi đặc biệt chú trọng vào các tương tác vi mô (micro-animations) và phản hồi xúc giác (haptic feedback) tinh tế, biến các thao tác đơn giản như "hoàn thành nhiệm vụ" trở thành một trải nghiệm thú vị và gây nghiện, từ đó gián tiếp thúc đẩy tỉ lệ duy trì người dùng (Retention Rate).</p>
+            </div>
+
+            <!-- Mục 2: Web Dạy Lập Trình (CodeTech) -->
+            <div style="margin-bottom: 30px; border: 1px solid #e0f2f2; border-radius: 8px; padding: 20px; background-color: #f7fcfc;">
+                <h3 style="color: var(--primary-color); border-bottom: 2px dashed #e0f2f2; padding-bottom: 10px; margin-top: 0;">2. Tối ưu hóa Hành trình học tập: Website CodeTech - Kiến trúc thông tin mang tính chuyển đổi</h3>
+                <p><strong>Cột mốc chiến lược:</strong> CodeTech là bằng chứng cho khả năng của tôi trong việc xử lý Kiến trúc Thông tin (IA) phức tạp và Thiết kế Linh hoạt (Responsive Design) ở quy mô lớn. Thử thách đặt ra là phải sắp xếp một thư viện nội dung khổng lồ sao cho người dùng, từ người mới bắt đầu đến chuyên gia, đều có thể tìm thấy con đường học tập của mình chỉ trong 3 cú nhấp chuột (3-Click Rule).</p>
+                <p>Tôi đã triển khai các kỹ thuật như Card Sorting và Tree Testing để xây dựng sơ đồ trang (Sitemap) logic, sau đó thiết kế một luồng chuyển đổi (Conversion Flow) từ trang đích (Landing Page) đến trang thanh toán. Bằng cách áp dụng nguyên tắc Kahneman's System 1 & 2 (Tư duy nhanh và chậm), tôi đã tối ưu hóa các form đăng ký và thông báo giá trị, giúp giảm thiểu 15% tỷ lệ bỏ ngang giỏ hàng (Cart Abandonment Rate) so với thiết kế ban đầu. Dự án này dạy tôi rằng, một thiết kế responsive tốt không chỉ là co giãn layout, mà là việc tái cấu trúc thông tin để luôn phù hợp với bối cảnh sử dụng của người dùng.</p>
+            </div>
+
+            <!-- Mục 3: Thực tập ECB Media -->
+            <div style="margin-bottom: 30px; border: 1px solid #e0f2f2; border-radius: 8px; padding: 20px; background-color: #f7fcfc;">
+                <h3 style="color: var(--primary-color); border-bottom: 2px dashed #e0f2f2; padding-bottom: 10px; margin-top: 0;">3. Hít thở bầu không khí chuyên nghiệp: Trải nghiệm tại ECB Media - Tốc độ và Tư duy Agency</h3>
+                <p><strong>Cột mốc chiến lược:</strong> Khoảng thời gian thực tập tại ECB Media là bước ngoặt giúp tôi chuyển đổi từ sinh viên lý thuyết sang một nhà thiết kế thực thụ, có tư duy thương mại. Tôi được rèn luyện trong môi trường agency tốc độ cao, nơi mỗi thiết kế cần phải được hoàn thiện nhanh chóng nhưng vẫn đảm bảo tính chính xác và hiệu quả truyền thông.</p>
+                <p>Tôi không chỉ thực hiện các yêu cầu thiết kế mà còn học cách phân tích brief, định lượng kết quả đầu ra và quản lý kỳ vọng của khách hàng. Tôi đã tham gia vào quy trình sáng tạo lặp đi lặp lại (iterative design), sử dụng dữ liệu phản hồi (feedback data) để tinh chỉnh các chiến dịch banner và tài liệu truyền thông. Kỹ năng bảo vệ ý tưởng thiết kế của tôi đã được nâng tầm; tôi học cách trình bày các quyết định thiết kế không dựa trên cảm tính cá nhân, mà dựa trên logic UX và mục tiêu kinh doanh của khách hàng. Điều này chứng minh khả năng cộng tác đa phòng ban và thích ứng nhanh với áp lực cao.</p>
+            </div>
+
+            <!-- Mục 4: Cảm nghĩ cá nhân -->
+            <div style="border: 1px solid #e0f2f2; border-radius: 8px; padding: 20px; background-color: #f7fcfc;">
+                <h3 style="color: var(--primary-color); border-bottom: 2px dashed #e0f2f2; padding-bottom: 10px; margin-top: 0;">4. Tầm nhìn chiến lược về UI/UX và Động lực cá nhân</h3>
+                <p style="font-style: italic;">"Thiết kế không phải là vẻ đẹp phù du, mà là giải pháp trường tồn tạo ra sự khác biệt cạnh tranh."</p>
+                <p>Qua những hành trình trên, niềm tin của tôi về vai trò của UI/UX đã phát triển từ việc tạo ra giao diện thân thiện sang việc trở thành một đòn bẩy chiến lược cho tăng trưởng. Tôi nhìn nhận thiết kế là một cuộc đối thoại không ngừng giữa người dùng, sản phẩm, và sự đổi mới công nghệ (đặc biệt là tiềm năng của AI trong cá nhân hóa trải nghiệm).</p>
+                <p>Mục tiêu của tôi là không chỉ đáp ứng mà còn phải vượt qua kỳ vọng của người dùng, tạo ra những sản phẩm có tính thẩm mỹ cao, dễ sử dụng, và quan trọng nhất là giải quyết triệt để vấn đề cốt lõi. Với nguồn năng lượng, tư duy phản biện và khả năng học hỏi không ngừng, tôi tin rằng mình có thể mang lại những đóng góp đột phá, giúp Haravan tăng cường sự trưởng thành về UX và định hình tương lai sản phẩm trong ngành Thương mại điện tử.</p>
+            </div>
+        </section>
+
         <!-- Section 5: Kỹ năng (Left 30% Icon / Right 70% Text) -->
         <section id="kynang" class="section" style="border-bottom: none;">
             <h2>Kỹ năng</h2>
@@ -178,15 +202,14 @@
                 <!-- Kỹ năng 1: Tư duy khởi nghiệp -->
                 <div class="skill-item" style="display: flex; gap: 20px; align-items: center; padding: 15px; border: 1px solid #ddd; border-radius: 8px;">
                     <div class="skill-icon-box" style="width: 30%; text-align: center; flex-shrink: 0;">
-                         <!-- Icon: Lightbulb for Idea -->
-                         <svg style="width: 50px; height: 50px; color: #FFD700; fill: #FFD700;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke="var(--primary-color)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .9-2.2 1.8-3.3A20.7 20.7 0 0 0 12 8a20.7 20.7 0 0 0-4.8 2.7c.9 1.1 1.6 2.3 1.8 3.3.1.9-.3 1.7-1.4 2.3A7.5 7.5 0 0 1 5 19c0 1.5 1.5 3 4.5 3h5c3 0 4.5-1.5 4.5-3a7.5 7.5 0 0 1-2.6-2.4c-1.1-.6-1.5-1.4-1.4-2.3z"/><path d="M9.5 2h5"/></svg>
+                         <!-- Thay thế Icon SVG bằng Image asu.jpg, thêm thuộc tính width và height -->
+                         <img src="asu.jpg" alt="ASU Master Class" class="skill-icon-img" width="60" height="60" onerror="this.onerror=null; this.src='https://placehold.co/60x60/008080/ffffff?text=ASU';">
                     </div>
                     <div class="skill-text-box" style="width: 70%;">
                         <strong style="color: var(--primary-color);">Tư duy Khởi nghiệp & Sáng tạo</strong>
                         <p style="margin: 5px 0 0;">ASU Master Class Summer 2025. Vận dụng tư duy phản biện và sáng tạo để tạo ra các giải pháp thiết kế đột phá.</p>
                     </div>
                 </div>
-
                 <!-- Kỹ năng 2: Thuyết trình và Giải quyết vấn đề -->
                 <div class="skill-item" style="display: flex; gap: 20px; align-items: center; padding: 15px; border: 1px solid #ddd; border-radius: 8px;">
                     <div class="skill-icon-box" style="width: 30%; text-align: center; flex-shrink: 0;">
@@ -222,7 +245,7 @@
             <div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 10px;">
                 <p style="margin: 5px 0;"><strong>Địa chỉ:</strong> Vườn dừa, Biên Hòa, Đồng Nai</p>
                 <p style="margin: 5px 0;"><strong>Điện thoại:</strong> 0365836506</p>
-                <p style="margin: 5px 0;"><strong>Email:</strong> <a href="mailto:dnth.bac@gmail.com" style="color: #4CAF50; text-decoration: none;">dnth.bac@gmail.com</a></p>
+                <p style="margin: 5px 0;"><strong>Email:</strong> <a href="mailto:dnth.bac@gmail.com" style="color: var(--accent-color); text-decoration: none;">dnth.bac@gmail.com</a></p>
                 <p style="margin: 5px 0;">
                     <a href="https://github.com/HBbdVJP" target="_blank" style="color: #aaa; text-decoration: none; margin-right: 15px;">
                         GitHub
@@ -236,14 +259,20 @@
         </div>
     </footer>
 
-    <!-- JavaScript for Smooth Scrolling (kept for internal section linking if needed) -->
+    <!-- JavaScript for Smooth Scrolling -->
     <script>
+        /**
+         * Hàm cuộn mượt đến section được chỉ định.
+         * @param {Event} event Sự kiện click.
+         * @param {string} id Id của section cần cuộn đến.
+         */
         function scrollToSection(event, id) {
-            event.preventDefault();
+            event.preventDefault(); // Ngăn chặn hành vi mặc định của thẻ <a>
             const element = document.getElementById(id);
             if (element) {
+                // Lấy vị trí top của phần tử, trừ đi chiều cao của header cố định
                 const headerHeight = document.querySelector('.header').offsetHeight;
-                const offsetTop = element.offsetTop - headerHeight - 10;
+                const offsetTop = element.offsetTop - headerHeight - 10; // -10px đệm thêm
                 
                 window.scrollTo({
                     top: offsetTop,
