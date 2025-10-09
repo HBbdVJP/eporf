@@ -20,20 +20,9 @@
             --primary-color: #008080; 
             --dark-bg: #1c3d52;
             --text-white: #ffffff;
+            --accent-color: #4CAF50; /* Màu xanh lá phụ đạo */
         }
 
-        /* Header Navigation - Nền xanh biển, căn phải */
-        .header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            background-color: var(--primary-color);
-            color: var(--text-white);
-            padding: 10px 20px;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-            z-index: 1000;
-        }
         /* Header Navigation - Căn giữa nội dung */
         .header {
             position: fixed;
@@ -103,7 +92,6 @@
             font-size: 1.8rem;
         }
         
-        
         /* Responsive adjustments */
         @media (max-width: 768px) {
             .nav-list {
@@ -121,32 +109,97 @@
                 grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)) !important;
             }
         }
+
+        /* Styling for the Interest Gallery */
+        .interest-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* 3 cột trên màn hình lớn */
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .interest-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+
+        .interest-item:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .interest-item img {
+            width: 100%;
+            height: 150px; /* Chiều cao cố định cho ảnh trong gallery */
+            object-fit: cover; /* Đảm bảo ảnh vừa khung mà không bị méo */
+            display: block;
+            filter: brightness(0.9); /* Làm tối nhẹ ảnh để text dễ đọc hơn */
+            transition: filter 0.3s ease-in-out;
+        }
+
+        .interest-item:hover img {
+            filter: brightness(1); /* Sáng hơn khi hover */
+        }
+
+        .interest-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+            color: var(--text-white);
+            padding: 10px;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(100%);
+            transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+        }
+
+        .interest-item:hover .interest-overlay {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .interest-overlay p {
+            margin: 0;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
     </style>
 </head>
 <body>
 
-    <!-- Header Navigation (Fixed Top) -->
-    <header class="header">
-        <nav>
-            <ul class="nav-list">
-                <li class="nav-item"><a href="index.html" class="nav-active">Trang chủ</a></li>
-                <li class="nav-item"><a href="education.html">Học vấn & Thành tích</a></li>
-                <li class="nav-item"><a href="skill.html">Kỹ năng & Kinh nghiệm</a></li>
-            </ul>
-        </nav>
+    
+
+<header class="header">
+        <div class="nav-wrapper">
+            <nav>
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-active">Trang chủ</a></li>
+                    <li class="nav-item"><a href="education.html">Học vấn & Thành tích</a></li>
+                    <li class="nav-item"><a href="skill.html">Kỹ năng & Kinh nghiệm</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <div class="container">
         
-        <!-- Section 1: Thông tin cá nhân (Left 35% / Right 65%) -->
-        <section id="thongtin" class="section">
+        
+
+<section id="thongtin" class="section">
             <h2>Thông tin cá nhân</h2>
             <div class="section1-content" style="display: flex; gap: 30px; align-items: center;">
                 
-                <!-- Left: 35% - Ảnh đại diện tròn (Đã thay thế pfp.png) -->
-                <div class="section1-left" style="width: 35%; flex-shrink: 0;">
-                    <!-- Khung chứa ảnh: Đã thêm các thuộc tính CSS để tạo khung tròn và đổ bóng -->
-                    <div style="
+                
+
+<div class="section1-left" style="width: 35%; flex-shrink: 0;">
+                    
+
+<div style="
                         width: 180px; 
                         height: 180px; 
                         border: 3px solid var(--primary-color);
@@ -155,8 +208,9 @@
                         border-radius: 9999px; /* Tròn */
                         overflow: hidden; /* Cần thiết để ảnh không tràn ra ngoài */
                     ">
-                        <!-- Thẻ <img> sử dụng file pfp.png -->
-                        <img src="pfp.png" alt="Ảnh đại diện cá nhân" style="
+                        
+
+<img src="pfp.png" alt="Ảnh đại diện cá nhân" style="
                             width: 100%; 
                             height: 100%; 
                             object-fit: cover; /* Đảm bảo ảnh cover hết khung mà không bị méo */
@@ -165,8 +219,9 @@
                     </div>
                 </div>
                 
-                <!-- Right: 65% - Chi tiết thông tin -->
-                <div class="section1-right" style="width: 65%;">
+                
+
+<div class="section1-right" style="width: 65%;">
                     <h1 style="color: var(--primary-color); margin-top: 0; font-size: 2.2rem; border-bottom: 2px solid #eee; padding-bottom: 5px;">Đỗ Nguyễn Trần Hoài Bắc</h1>
                     <p style="margin: 5px 0 15px 0;"><strong style="color: var(--primary-color); font-size: 1.1rem;">Ứng tuyển: UI/UX Designer - HaraSocial (Haravan)</strong></p>
                     <div style="font-size: 1rem; line-height: 1.6;">
@@ -179,8 +234,9 @@
             </div>
         </section>
 
-        <!-- Section 2: Mục tiêu nghề nghiệp -->
-        <section id="muctieu" class="section">
+        
+
+<section id="muctieu" class="section">
             <h2>Mục tiêu nghề nghiệp</h2>
             <div>
                 <h3 style="color: var(--primary-color); font-size: 1.3rem;">Vị trí ứng tuyển UI/UX designer cho nền tảng HaraSocial của quý công ty Haravan</h3>
@@ -189,85 +245,90 @@
             
             <div style="margin-top: 25px;">
                 <h3 style="color: var(--primary-color); font-size: 1.3rem;">Mục tiêu phát triển bản thân trong quá trình làm việc</h3>
-                <p>Trong 2 năm đầu, tôi đặt mục tiêu áp dụng kỹ năng chuyên môn về Figma vào công việc của công ty, nghiên cứu người dùng và kiểm thử khả năng sử dụng (usability testing), trở thành thành viên cốt cán trong các dự án thiết kế quan trọng. Về dài hạn, tôi mong muốn phát triển thành một Chuyên gia thiết kế sản phẩm (Product Designer) có khả năng định hình chiến lược sản phẩm, không chỉ dừng lại ở mặt giao diện mà còn hiểu sâu sắc về kinh doanh và công nghệ.</p>
+                <p>Trong 2 năm đầu, tôi đặt mục tiêu hoàn thiện kỹ năng chuyên môn về Figma, nghiên cứu người dùng và kiểm thử khả năng sử dụng (usability testing), trở thành thành viên cốt cán trong các dự án thiết kế quan trọng. Về dài hạn, tôi mong muốn phát triển thành một Chuyên gia thiết kế sản phẩm (Product Designer) có khả năng định hình chiến lược sản phẩm, không chỉ dừng lại ở mặt giao diện mà còn hiểu sâu sắc về kinh doanh và công nghệ.</p>
             </div>
         </section>
 
-        <!-- Section 7: Sở thích -->
-        <section id="sothich" class="section" style="border-bottom: none;">
+        
+
+<section id="sothich" class="section" style="border-bottom: none;">
             <h2>Sở thích</h2>
             <p style="font-style: italic;">Khám phá văn hóa qua du lịch trải nghiệm, nghiên cứu hành vi người dùng, thiết kế giao diện sáng tạo, chụp ảnh concept.</p>
+
             <div class="interest-gallery">
                 
 
-                <div class="interest-item">
-                                    <!-- Picsum: Du lịch trải nghiệm (ID 165) -->
-                                    <img src="https://picsum.photos/id/165/200/150" alt="Du lịch trải nghiệm">
-                                    <div class="interest-overlay">
-                                        <p>Du lịch trải nghiệm</p>
-                                    </div>
-                                </div>
+<div class="interest-item">
+                    <!-- Picsum: Du lịch trải nghiệm (ID 165) -->
+                    <img src="https://picsum.photos/id/165/200/150" alt="Du lịch trải nghiệm">
+                    <div class="interest-overlay">
+                        <p>Du lịch trải nghiệm</p>
+                    </div>
+                </div>
+
                 
-                                
+
+<div class="interest-item">
+                    <!-- Picsum: Nghiên cứu hành vi (ID 405) -->
+                    <img src="https://picsum.photos/id/405/200/150" alt="Nghiên cứu hành vi người dùng">
+                    <div class="interest-overlay">
+                        <p>Nghiên cứu hành vi người dùng</p>
+                    </div>
+                </div>
+
                 
-                <div class="interest-item">
-                                    <!-- Picsum: Nghiên cứu hành vi (ID 405) -->
-                                    <img src="https://picsum.photos/id/405/200/150" alt="Nghiên cứu hành vi người dùng">
-                                    <div class="interest-overlay">
-                                        <p>Nghiên cứu hành vi người dùng</p>
-                                    </div>
-                                </div>
+
+<div class="interest-item">
+                    <!-- Picsum: Thiết kế giao diện (ID 214) -->
+                    <img src="https://picsum.photos/id/214/200/150" alt="Thiết kế giao diện sáng tạo">
+                    <div class="interest-overlay">
+                        <p>Thiết kế giao diện sáng tạo</p>
+                    </div>
+                </div>
+
                 
-                                
+
+<div class="interest-item">
+                    <!-- Picsum: Chụp ảnh (ID 500) -->
+                    <img src="https://picsum.photos/id/500/200/150" alt="Chụp ảnh concept">
+                    <div class="interest-overlay">
+                        <p>Chụp ảnh concept</p>
+                    </div>
+                </div>
                 
-                <div class="interest-item">
-                                    <!-- Picsum: Thiết kế giao diện (ID 214) -->
-                                    <img src="https://picsum.photos/id/214/200/150" alt="Thiết kế giao diện sáng tạo">
-                                    <div class="interest-overlay">
-                                        <p>Thiết kế giao diện sáng tạo</p>
-                                    </div>
-                                </div>
                 
-                                
-                
-                <div class="interest-item">
-                                    <!-- Picsum: Chụp ảnh (ID 500) -->
-                                    <img src="https://picsum.photos/id/500/200/150" alt="Chụp ảnh concept">
-                                    <div class="interest-overlay">
-                                        <p>Chụp ảnh concept</p>
-                                    </div>
-                                </div>
-                                
-                                
-                
-                <div class="interest-item">
-                                    <!-- Picsum: Đọc sách (ID 23) -->
-                                    <img src="https://picsum.photos/id/23/200/150" alt="Đọc sách">
-                                    <div class="interest-overlay">
-                                        <p>Đọc sách</p>
-                                    </div>
-                                </div>
-                
-                <div class="interest-item">
-                                    <!-- Picsum: Thể thao (ID 1023) -->
-                                    <img src="https://picsum.photos/id/1023/200/150" alt="Thể thao">
-                                    <div class="interest-overlay">
-                                        <p>Chơi thể thao</p>
-                                    </div>
-                                </div>
-                            </div>
+
+<div class="interest-item">
+                    <!-- Picsum: Đọc sách (ID 23) -->
+                    <img src="https://picsum.photos/id/23/200/150" alt="Đọc sách">
+                    <div class="interest-overlay">
+                        <p>Đọc sách</p>
+                    </div>
+                </div>
+
+                 
+
+<div class="interest-item">
+                    <!-- Picsum: Thể thao (ID 1023) -->
+                    <img src="https://picsum.photos/id/1023/200/150" alt="Thể thao">
+                    <div class="interest-overlay">
+                        <p>Chơi thể thao</p>
+                    </div>
+                </div>
+            </div>
         </section>
 
     </div>
 
-    <!-- Footer Contact (Nền đen xanh, chữ trắng) -->
-    <footer style="background-color: var(--dark-bg); color: var(--text-white); padding: 30px 20px; text-align: center; font-size: 0.9rem;">
+    
+
+<footer style="background-color: var(--dark-bg); color: var(--text-white); padding: 30px 20px; text-align: center; font-size: 0.9rem;">
         <div class="container">
             <h3 style="color: var(--text-white); margin-top: 0; border-bottom: 1px solid rgba(255, 255, 255, 0.2); padding-bottom: 10px;">Liên hệ</h3>
             <div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 10px;">
                 <p style="margin: 5px 0;"><strong>Địa chỉ:</strong> Vườn dừa, Biên Hòa, Đồng Nai</p>
                 <p style="margin: 5px 0;"><strong>Điện thoại:</strong> 0365836506</p>
-                <p style="margin: 5px 0;"><strong>Email:</strong> <a href="mailto:dnth.bac@gmail.com" style="color: #4CAF50; text-decoration: none;">dnth.bac@gmail.com</a></p>
+                <p style="margin: 5px 0;"><strong>Email:</strong> <a href="mailto:dnth.bac@gmail.com" style="color: var(--accent-color); text-decoration: none;">dnth.bac@gmail.com</a></p>
                 <p style="margin: 5px 0;">
                     <a href="https://github.com/HBbdVJP" target="_blank" style="color: #aaa; text-decoration: none; margin-right: 15px;">
                         GitHub
@@ -281,8 +342,9 @@
         </div>
     </footer>
 
-    <!-- JavaScript for Smooth Scrolling (kept for internal section linking if needed) -->
-    <script>
+    
+
+<script>
         function scrollToSection(event, id) {
             event.preventDefault();
             const element = document.getElementById(id);
